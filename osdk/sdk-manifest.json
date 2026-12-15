@@ -1,0 +1,86 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-isic-102-v1",
+  "ontologyApiName": "cloudItonamiAppItonamiCloudItonamiIsic1020",
+  "ontologySha256": "f766daeec572219c071e6b00fdcfeb995c7c6a2cb39c98124f4e4eae5fce00da",
+  "ontologyMetadataSha256": "b654735fa812b77b4b1e9a5beb820a3647874044e1fdfccc46b1b3a2ff38c284",
+  "sdkTreeSha256": "26d0cb2aec80d995aff8f7bae3ab2713f136c9869da18114367672fd89d897d0",
+  "fileCount": 19,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "73903b4a29b28240eb52130f8bc87f114a4fe8a27e11a4f0a0963595fa52eb0d"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "73a9b2a40ea16a99ceb80dfe7fe96017da066d6e24844a671d6c55bd413f5d5c"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "6816fc59a58e27099583bf52fc54dec6c0bc9d4712e4cc0a599ea252424c054a"
+    },
+    {
+      "path": "sdk/ontology/actions/initiateRecallAssessment.ts",
+      "sha256": "30060cb142eb12cdd5594495c189ba3a50c2e6b0aa5dbe7100ff2b066daf7183"
+    },
+    {
+      "path": "sdk/ontology/actions/logProcessingPhase.ts",
+      "sha256": "6671c4df9f14845d68be0061100e1c164e032bf7c473cd58a48202bc337e1d49"
+    },
+    {
+      "path": "sdk/ontology/actions/recordQualityTest.ts",
+      "sha256": "c253781559e7db2629dbd5c9387a30545347c8a156f468b34fc64a9de08736c2"
+    },
+    {
+      "path": "sdk/ontology/actions/registerIntakeBatch.ts",
+      "sha256": "4ee07e74c0f15dcc9350140bc6ac5f94cb0deeff71c16c05645728443c5f4ca7"
+    },
+    {
+      "path": "sdk/ontology/actions/updateColdChainStatus.ts",
+      "sha256": "2e8476877a86d24421a0eeb01d309a4f8ca47ee7f8955c2cb133c696d32abb08"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "41e144ee33120d12718dd8e0efb20404e1d2d862352f61368e89646b8ee91105"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "ca91e5165e8507636271b53a1b1147715c9acb2a4402d704357fecdb27aee2a2"
+    },
+    {
+      "path": "sdk/ontology/objects/ColdChainUnit.ts",
+      "sha256": "ad8ac4d4509674501e38e710324c07de55647e4dbbe1af3de3f0e3c529175474"
+    },
+    {
+      "path": "sdk/ontology/objects/IntakeBatch.ts",
+      "sha256": "12b600b4a8275552fc0ac9530a384f135eb112699ff3e03733ec92c1ab1e7a0d"
+    },
+    {
+      "path": "sdk/ontology/objects/ProcessingPhaseRecord.ts",
+      "sha256": "7ddd2c299db360b9a924105e570fc53ef493436e364757a596229d45e33291f5"
+    },
+    {
+      "path": "sdk/ontology/objects/QualityTestRecord.ts",
+      "sha256": "8a69a82c930c8867c442fda5ad526a9f31e6c9cd787eff76aeeffe6675e9ec70"
+    },
+    {
+      "path": "sdk/ontology/objects/RecallAssessment.ts",
+      "sha256": "1854d02f23063a33eecf664b6636402388ddbc5fe0066af1b7b8cdca24f93a2a"
+    },
+    {
+      "path": "sdk/ontology/objects/TraceabilityLot.ts",
+      "sha256": "c6ab2349229bf0ba1e3cd24afa949a0dd5879a833eaaec2aaad25bac86c9d289"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}
