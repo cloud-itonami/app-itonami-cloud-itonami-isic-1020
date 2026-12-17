@@ -1,7 +1,7 @@
 import type { PropertyDef as $PropertyDef } from '@osdk/client';
 import { $osdkMetadata } from '../../OntologyMetadata.js';
 import type { $ExpectedClientVersion } from '../../OntologyMetadata.js';
-import type { TraceabilityLot } from './TraceabilityLot.js';
+import type { Isic1020ConceptNode } from './Isic1020ConceptNode.js';
 import type {
   PropertyKeys as $PropertyKeys,
   ObjectTypeDefinition as $ObjectTypeDefinition,
@@ -15,39 +15,40 @@ import type {
   SingleLinkAccessor as $SingleLinkAccessor,
 } from '@osdk/client';
 
-export namespace RecallAssessment {
+export namespace Isic1020CrosswalkEdge {
   export type PropertyKeys =
-    | 'affectedLotCount'
-    | 'assessedAt'
+    | 'canonicalTargetId'
+    | 'conceptNodeId'
     | 'createdAt'
+    | 'crosswalkEdgeId'
     | 'egressPermitted'
-    | 'entityId'
     | 'executionMode'
     | 'governanceStatus'
-    | 'governorApproved'
-    | 'recallRequired'
-    | 'riskClassification'
-    | 'triggerEvent'
+    | 'mappingRelation'
+    | 'ontologyVerificationState'
+    | 'repositoryAnchorId'
+    | 'targetConceptCode'
+    | 'targetSchemeCode'
     | 'updatedAt'
     | 'validationDigest';
 
   export interface Links {
-    readonly affectedLot: $SingleLinkAccessor<TraceabilityLot>;
+    readonly sourceConcept: $SingleLinkAccessor<Isic1020ConceptNode>;
   }
 
   export interface Props {
     /**
      *   property status: active
      *
-     *   display name: 'AffectedLotCount'
+     *   display name: 'CanonicalTargetId'
      */
-    readonly affectedLotCount: $PropType['integer'] | undefined;
+    readonly canonicalTargetId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'AssessedAt'
+     *   display name: 'ConceptNodeId'
      */
-    readonly assessedAt: $PropType['timestamp'] | undefined;
+    readonly conceptNodeId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -57,15 +58,15 @@ export namespace RecallAssessment {
     /**
      *   property status: active
      *
-     *   display name: 'EgressPermitted'
+     *   display name: 'CrosswalkEdgeId'
      */
-    readonly egressPermitted: $PropType['boolean'] | undefined;
+    readonly crosswalkEdgeId: $PropType['string'];
     /**
      *   property status: active
      *
-     *   display name: 'EntityId'
+     *   display name: 'EgressPermitted'
      */
-    readonly entityId: $PropType['string'];
+    readonly egressPermitted: $PropType['boolean'] | undefined;
     /**
      *   property status: active
      *
@@ -81,27 +82,33 @@ export namespace RecallAssessment {
     /**
      *   property status: active
      *
-     *   display name: 'GovernorApproved'
+     *   display name: 'MappingRelation'
      */
-    readonly governorApproved: $PropType['boolean'] | undefined;
+    readonly mappingRelation: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'RecallRequired'
+     *   display name: 'OntologyVerificationState'
      */
-    readonly recallRequired: $PropType['boolean'] | undefined;
+    readonly ontologyVerificationState: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'RiskClassification'
+     *   display name: 'RepositoryAnchorId'
      */
-    readonly riskClassification: $PropType['string'] | undefined;
+    readonly repositoryAnchorId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'TriggerEvent'
+     *   display name: 'TargetConceptCode'
      */
-    readonly triggerEvent: $PropType['string'] | undefined;
+    readonly targetConceptCode: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'TargetSchemeCode'
+     */
+    readonly targetSchemeCode: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -117,35 +124,35 @@ export namespace RecallAssessment {
   }
   export type StrictProps = Props;
 
-  export interface ObjectSet extends $ObjectSet<RecallAssessment, RecallAssessment.ObjectSet> {}
+  export interface ObjectSet extends $ObjectSet<Isic1020CrosswalkEdge, Isic1020CrosswalkEdge.ObjectSet> {}
 
   export type OsdkInstance<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof RecallAssessment.Props = keyof RecallAssessment.Props,
-  > = $Osdk.Instance<RecallAssessment, OPTIONS, K>;
+    K extends keyof Isic1020CrosswalkEdge.Props = keyof Isic1020CrosswalkEdge.Props,
+  > = $Osdk.Instance<Isic1020CrosswalkEdge, OPTIONS, K>;
 
   /** @deprecated use OsdkInstance */
   export type OsdkObject<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof RecallAssessment.Props = keyof RecallAssessment.Props,
+    K extends keyof Isic1020CrosswalkEdge.Props = keyof Isic1020CrosswalkEdge.Props,
   > = OsdkInstance<OPTIONS, K>;
 }
 
-export interface RecallAssessment extends $ObjectTypeDefinition {
+export interface Isic1020CrosswalkEdge extends $ObjectTypeDefinition {
   osdkMetadata: typeof $osdkMetadata;
   type: 'object';
-  apiName: 'RecallAssessment';
-  primaryKeyApiName: 'entityId';
+  apiName: 'Isic1020CrosswalkEdge';
+  primaryKeyApiName: 'crosswalkEdgeId';
   primaryKeyType: 'string';
   __DefinitionMetadata?: {
-    objectSet: RecallAssessment.ObjectSet;
-    props: RecallAssessment.Props;
-    linksType: RecallAssessment.Links;
-    strictProps: RecallAssessment.StrictProps;
-    requiredProps: 'entityId';
-    apiName: 'RecallAssessment';
-    description: 'An assessment record evaluating whether a product lot requires a recall action, including risk classification and scope determination.';
-    displayName: 'Recall Assessment';
+    objectSet: Isic1020CrosswalkEdge.ObjectSet;
+    props: Isic1020CrosswalkEdge.Props;
+    linksType: Isic1020CrosswalkEdge.Links;
+    strictProps: Isic1020CrosswalkEdge.StrictProps;
+    requiredProps: 'crosswalkEdgeId';
+    apiName: 'Isic1020CrosswalkEdge';
+    description: 'Deterministic typed crosswalk link connecting ISIC-1020 concepts to external registries.';
+    displayName: 'ISIC-1020 Crosswalk Edge';
     icon: {
       type: 'blueprint';
       color: '#2D72D2';
@@ -153,30 +160,30 @@ export interface RecallAssessment extends $ObjectTypeDefinition {
     };
     implements: [];
     interfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     inverseInterfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     links: {
-      affectedLot: $ObjectMetadata.Link<TraceabilityLot, false>;
+      sourceConcept: $ObjectMetadata.Link<Isic1020ConceptNode, false>;
     };
     pluralDisplayName: '';
-    primaryKeyApiName: 'entityId';
+    primaryKeyApiName: 'crosswalkEdgeId';
     primaryKeyType: 'string';
     properties: {
       /**
        *   property status: active
        *
-       *   display name: 'AffectedLotCount'
+       *   display name: 'CanonicalTargetId'
        */
-      affectedLotCount: $PropertyDef<'integer', 'nullable', 'single'>;
+      canonicalTargetId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'AssessedAt'
+       *   display name: 'ConceptNodeId'
        */
-      assessedAt: $PropertyDef<'timestamp', 'nullable', 'single'>;
+      conceptNodeId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -186,15 +193,15 @@ export interface RecallAssessment extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'EgressPermitted'
+       *   display name: 'CrosswalkEdgeId'
        */
-      egressPermitted: $PropertyDef<'boolean', 'nullable', 'single'>;
+      crosswalkEdgeId: $PropertyDef<'string', 'non-nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'EntityId'
+       *   display name: 'EgressPermitted'
        */
-      entityId: $PropertyDef<'string', 'non-nullable', 'single'>;
+      egressPermitted: $PropertyDef<'boolean', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -210,27 +217,33 @@ export interface RecallAssessment extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'GovernorApproved'
+       *   display name: 'MappingRelation'
        */
-      governorApproved: $PropertyDef<'boolean', 'nullable', 'single'>;
+      mappingRelation: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'RecallRequired'
+       *   display name: 'OntologyVerificationState'
        */
-      recallRequired: $PropertyDef<'boolean', 'nullable', 'single'>;
+      ontologyVerificationState: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'RiskClassification'
+       *   display name: 'RepositoryAnchorId'
        */
-      riskClassification: $PropertyDef<'string', 'nullable', 'single'>;
+      repositoryAnchorId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'TriggerEvent'
+       *   display name: 'TargetConceptCode'
        */
-      triggerEvent: $PropertyDef<'string', 'nullable', 'single'>;
+      targetConceptCode: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'TargetSchemeCode'
+       */
+      targetSchemeCode: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -244,21 +257,21 @@ export interface RecallAssessment extends $ObjectTypeDefinition {
        */
       validationDigest: $PropertyDef<'string', 'nullable', 'single'>;
     };
-    rid: 'ri.RecallAssessment';
+    rid: 'ri.Isic1020CrosswalkEdge';
     status: 'ACTIVE';
-    titleProperty: 'entityId';
+    titleProperty: 'crosswalkEdgeId';
     type: 'object';
     visibility: undefined;
   };
 }
 
-export const RecallAssessment = {
+export const Isic1020CrosswalkEdge = {
   type: 'object',
-  apiName: 'RecallAssessment',
+  apiName: 'Isic1020CrosswalkEdge',
   osdkMetadata: $osdkMetadata,
-  primaryKeyApiName: 'entityId',
+  primaryKeyApiName: 'crosswalkEdgeId',
   primaryKeyType: 'string',
   internalDoNotUseMetadata: {
-    rid: 'ri.RecallAssessment',
+    rid: 'ri.Isic1020CrosswalkEdge',
   },
-} satisfies RecallAssessment & { internalDoNotUseMetadata: { rid: string } } as RecallAssessment;
+} satisfies Isic1020CrosswalkEdge & { internalDoNotUseMetadata: { rid: string } } as Isic1020CrosswalkEdge;
